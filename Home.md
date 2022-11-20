@@ -28,3 +28,8 @@ We learned how to code in JavaScript using ReactJS. We learned about using new A
 ## What's next for Studium
 
 We hope to host the application online and introduce user accounts. This would allow the application to get one step closer with the user, allowing them to tailor the services of their app based on their preferences and save them.
+
+![musicpage](https://user-images.githubusercontent.com/63167805/202910072-1ee49ce7-659b-4020-ab88-6357b3123fb0.jpg)
+![mappage](https://user-images.githubusercontent.com/63167805/202910075-d06a40d5-5703-4fc1-a2d5-84abf19ed2d6.jpg)
+![homepage](https://user-images.githubusercontent.com/63167805/202910076-2d233031-fa66-4575-84f8-39560bfa50f5.jpg)
+![focuspage](https://user-images.githubusercontent.com/63167805/202910077-9852ee7a-dfb5-4891-ac80-016fcfc8dc50.jpg)
